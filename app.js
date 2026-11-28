@@ -1,6 +1,4 @@
 require("dotenv").config();
-console.log(process.env.CLOUD_API_KEY);
-console.log(process.env);
 
 const express = require("express");
 const app = express();

@@ -156,6 +156,4 @@ res.status(statusCode).render("error", { statusCode, message });
 SERVER
 ========================================================= */
 
-app.listen(8080, () => {
-console.log("Server is listening on port 8080");
-});
+module.exports = app;
